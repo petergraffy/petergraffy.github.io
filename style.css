@@ -25,7 +25,7 @@ nav a { font-size: .9rem; color: var(--muted); text-decoration: none; padding-bl
 nav a:hover { color: var(--accent); text-decoration: underline; }
 .skip-link { position: absolute; top: -100px; left: 1rem; background: var(--paper); padding: .7rem 1rem; z-index: 20; }
 .skip-link:focus { top: 1rem; }
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: clamp(2rem, 7vw, 6rem); padding: 4.5rem 0 3.5rem; align-items: start; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: clamp(2rem, 7vw, 6rem); padding: 4.5rem 0 3.5rem; align-items: start; border-bottom: 1px solid var(--line); }
 .hero-copy { padding-top: .7rem; }
 .eyebrow { color: var(--accent); font-size: .74rem; letter-spacing: .11em; text-transform: uppercase; font-weight: 600; margin-bottom: 1rem; }
 .lead { font-size: 1.18rem; line-height: 1.65; }
@@ -50,11 +50,6 @@ audio { display: block; width: 100%; height: 54px; margin: 1.2rem 0 1rem; }
 .research-note h3 { color: var(--ink); font-size: .95rem; margin-bottom: .8rem; }
 .research-note ul { padding-left: 1rem; }
 .research-note li { margin-bottom: .6rem; }
-.training-summary { border-block: 1px solid var(--line); padding: 1.4rem 0 1.6rem; }
-.training-summary h2 { font-family: inherit; font-size: .85rem; font-weight: 600; letter-spacing: 0; margin-bottom: 1rem; color: var(--muted); }
-.training-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem 1.8rem; font-size: .82rem; line-height: 1.6; }
-.training-list strong { display: block; font-weight: 500; }
-.training-list span { display: block; color: var(--muted); font-size: .78rem; }
 .card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 3.5rem; }
 .card { border-top: 1px solid var(--line); padding-top: 1rem; }
 .tag, .source { color: var(--muted); font-size: .78rem; margin-bottom: .5rem; }
@@ -106,7 +101,6 @@ footer p { margin: 0; }
     .podcast-label .eyebrow { margin-bottom: .3rem; }
     .two-column { grid-template-columns: 1fr; gap: 2rem; }
     .research-note { max-width: 100%; }
-    .training-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .card-grid, .media-grid { column-gap: 2rem; }
     .publication { grid-template-columns: 160px minmax(0, 1fr); gap: 1.5rem; }
     .personal { grid-template-columns: 1fr; gap: 1.5rem; }
